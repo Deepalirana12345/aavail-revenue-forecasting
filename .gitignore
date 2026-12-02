@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+logs/
+models/
+cs-train/ts-data/
+.ipynb_checkpoints/
